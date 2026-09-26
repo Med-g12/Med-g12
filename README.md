@@ -58,7 +58,7 @@ Portfolio: https://mdwn-portfolio.vercel.app/
 
 - Email: [mdwn5621@gmail.com](mailto:mdwn5621@gmail.com)  
 - LinkedIn: [Connect with me](https://www.linkedin.com/)  
-- Portfolio: [See my work](https://yourportfolio.com)
+- Portfolio: [See my work](https://mdwn-portfolio.vercel.app/)
 
 ---
 
