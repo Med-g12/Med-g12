@@ -25,15 +25,34 @@ I'm a BS Computer Science student who builds modern, responsive, and user-focuse
 
 ---
 
-## 🚀 What I Work On
+<h2 align="center">🚀 What I Work On</h2>
 
-| Focus | Stack |
-|-------|-------|
-| **Web Applications** | Vue / React + Tailwind CSS |
-| **Full-Stack Projects** | Laravel + Frontend frameworks |
-| **Game Development** | Unity (C#) |
-| **Machine Learning** | Python |
-| **UI/UX Design** | Figma |
+<table align="center">
+  <tr>
+    <th>Focus</th>
+    <th>Stack</th>
+  </tr>
+  <tr>
+    <td><strong>Web Applications</strong></td>
+    <td>Vue / React + Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td><strong>Full-Stack Projects</strong></td>
+    <td>Laravel + Frontend frameworks</td>
+  </tr>
+  <tr>
+    <td><strong>Game Development</strong></td>
+    <td>Unity (C#)</td>
+  </tr>
+  <tr>
+    <td><strong>Machine Learning</strong></td>
+    <td>Python</td>
+  </tr>
+  <tr>
+    <td><strong>UI/UX Design</strong></td>
+    <td>Figma</td>
+  </tr>
+</table>
 
 ---
 
