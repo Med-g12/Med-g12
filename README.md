@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Med-g12/Med-g12/main/banner.svg" width="100%" alt="Medwin Gardose" />
+<img src="https://raw.githubusercontent.com/Med-g12/Med-g12/main/banner.svg?v=4" width="100%" alt="Medwin Gardose - Web Developer, Game Developer, UI/UX Designer" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mdwn--portfolio.vercel.app-166534?style=for-the-badge&logo=vercel&logoColor=white)](https://mdwn-portfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-mdwn5621@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdwn5621@gmail.com)
