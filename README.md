@@ -1,12 +1,8 @@
 <div align="center">
 
-# Medwin Gardose
+<img src="https://raw.githubusercontent.com/Med-g12/Med-g12/main/banner.svg" width="100%" alt="Medwin Gardose" />
 
-**Web Developer · Game Developer · UI/UX Designer**
-
-Computer Science student at STI College Davao, Philippines 🇵🇭
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-mdwn--portfolio.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://mdwn-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mdwn--portfolio.vercel.app-166534?style=for-the-badge&logo=vercel&logoColor=white)](https://mdwn-portfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-mdwn5621@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdwn5621@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/medwin-gardose-0344063b8/)
 
