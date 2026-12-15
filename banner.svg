@@ -58,7 +58,7 @@
   <text class="lbl" x="90" y="128">HELLO, I'M</text>
   <text class="name" x="90" y="212">Medwin Gardose</text>
   <rect class="bar" x="90" y="238" width="110" height="3" fill="#16a34a"/>
-  <text class="role" x="90" y="292">Web Developer  /  Game Developer  /  UI/UX Designer</text>
+  <text class="role" x="90" y="292">Full-Stack Web Developer  /  UI/UX Designer</text>
   <text class="sch" x="90" y="334">Computer Science student at STI College Davao, Philippines</text>
 
   <circle class="r1" cx="960" cy="200" r="112" fill="none" stroke="#14532d" stroke-width="2" stroke-dasharray="5 15"/>
