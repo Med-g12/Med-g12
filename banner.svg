@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#03180a"/>
+      <stop offset="100%" stop-color="#0f5132"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
+      .fade { opacity: 0; animation: fadeUp 1s ease-out forwards; }
+      .d1 { animation-delay: 0.2s; }
+      .d2 { animation-delay: 0.7s; }
+      .d3 { animation-delay: 1.2s; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(15px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .wave1 { animation: drift 8s ease-in-out infinite alternate; }
+      .wave2 { animation: drift 11s ease-in-out infinite alternate-reverse; }
+      @keyframes drift {
+        from { transform: translateX(-40px); }
+        to   { transform: translateX(40px); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <path class="wave1" d="M-100 340 Q 150 290 400 340 T 900 340 T 1400 340 V400 H-100 Z" fill="#166534" opacity="0.35"/>
+  <path class="wave2" d="M-100 365 Q 200 320 450 365 T 950 365 T 1400 365 V400 H-100 Z" fill="#052e16" opacity="0.7"/>
+
+  <text class="fade d1" x="600" y="150" font-size="64" font-weight="800" fill="#ffffff">Medwin Gardose</text>
+  <text class="fade d2" x="600" y="210" font-size="26" font-weight="700" fill="#4ade80">Web Developer · Game Developer · UI/UX Designer</text>
+  <text class="fade d3" x="600" y="260" font-size="20" fill="#d1fae5">Computer Science student at STI College Davao, Philippines 🇵🇭</text>
+</svg>
