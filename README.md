@@ -56,7 +56,7 @@ I'm a BS Computer Science student who builds modern, responsive, and user-focuse
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,vue,react,nuxt,next,tailwind,laravel,php,python,unity,cs,supabase,figma,git,github" />
+<img src="https://raw.githubusercontent.com/Med-g12/Med-g12/main/techstack.svg?v=1" width="100%" alt="Tech stack: HTML, CSS, JavaScript, Vue, React, Nuxt, Next.js, Tailwind CSS, Laravel, PHP, Python, Unity, C#, Supabase, Figma, Git, GitHub" />
 
 </div>
 
