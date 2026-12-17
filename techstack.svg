@@ -11,7 +11,23 @@
     </pattern>
   </defs>
   <style>
-    .t { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; fill: #e4e4e7; }
+    .t {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  fill: #e4e4e7;
+}
+
+@media (max-width: 900px) {
+  .t {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .t {
+    font-size: 16px;
+  }
+}
   </style>
   <rect width="1200" height="192" rx="18" fill="#080b10"/>
   <g clip-path="url(#clip)">
