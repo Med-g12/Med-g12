@@ -12,13 +12,21 @@
 
 ## 👨‍💻 About Me
 
-I'm a BS Computer Science student who builds modern, responsive, and user-focused applications. I enjoy turning ideas into clean, functional digital experiences across the frontend and backend, and I also create games with Unity and have hands-on experience in machine learning.
+I'm a Computer Science student at STI College Davao. I build web apps with Vue, React, and Laravel, make 2D games in Unity, and use Python for machine learning projects. I usually design the interface in Figma before I build it.
 
-- 🌐 Building web apps with Vue, React, Laravel, and Tailwind CSS
-- 🎮 Developing 2D games in Unity
-- 🎨 Designing interfaces and prototypes in Figma
-- 🤖 Experienced in machine learning with Python
+**Roles**
 
+- **Full-Stack Web Developer:** Vue, React, Nuxt, Next.js, and Laravel
+- **Game Developer:** Unity (C#)
+- **UI/UX Designer:** interface design and prototyping in Figma
+
+**Projects**
+
+- **Skin disease detection app (thesis):** a web app that scans skin conditions, refers users to a doctor, and books appointments, built with machine learning, Laravel, and Nuxt.
+- **Mini Mages:** a 2D action game in Unity with a mage who uses four elemental wands (fire, earth, wind, water), plus enemies and bosses
+- **Owe Tracker:** a mobile-friendly Next.js web app for tracking money you owe and money owed to you, with due dates, a running balance, and everything saved locally in the browser
+- **Business operations platform:** a React and Laravel app for tracking business operations and displaying products, with built-in communication
+- **Flashcard Reviewer:** a study app built with Vue and Laravel
 ---
 
 <h2 align="center">🚀 What I Work On</h2>
