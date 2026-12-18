@@ -12,13 +12,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at STI College Davao. I build web apps with Vue, React, and Laravel, make 2D games in Unity, and use Python for machine learning projects. I usually design the interface in Figma before I build it.
-
-**Roles**
-
-- **Full-Stack Web Developer:** Vue, React, Nuxt, Next.js, and Laravel
-- **Game Developer:** Unity (C#)
-- **UI/UX Designer:** interface design and prototyping in Figma
+I'm a developer based in Davao, Philippines, working across web, games, and design. I build full-stack web applications and 2D games, and I pay attention to both the UI/UX and the backend of everything I make.
 
 **Projects**
 
@@ -29,24 +23,24 @@ I'm a Computer Science student at STI College Davao. I build web apps with Vue, 
 - **Flashcard Reviewer:** a study app built with Vue and Laravel
 ---
 
-<h2 align="center">🚀 What I Work On</h2>
+<h2>🚀 What I Work On</h2>
 
 <table align="center">
   <tr>
-    <th>Focus</th>
-    <th>Stack</th>
+    <th>Area</th>
+    <th>Tools</th>
   </tr>
   <tr>
-    <td><strong>Web Applications</strong></td>
-    <td>Vue / React + Tailwind CSS</td>
+    <td><strong>Frontend</strong></td>
+    <td>HTML, CSS, JavaScript, Vue, React, Nuxt, Next.js, Tailwind CSS</td>
   </tr>
   <tr>
-    <td><strong>Full-Stack Projects</strong></td>
-    <td>Laravel + Frontend frameworks</td>
+    <td><strong>Backend</strong></td>
+    <td>Laravel, PHP, Supabase</td>
   </tr>
   <tr>
     <td><strong>Game Development</strong></td>
-    <td>Unity (C#)</td>
+    <td>Unity, C#</td>
   </tr>
   <tr>
     <td><strong>Machine Learning</strong></td>
@@ -55,6 +49,10 @@ I'm a Computer Science student at STI College Davao. I build web apps with Vue, 
   <tr>
     <td><strong>UI/UX Design</strong></td>
     <td>Figma</td>
+  </tr>
+  <tr>
+    <td><strong>Version Control</strong></td>
+    <td>Git, GitHub</td>
   </tr>
 </table>
 
